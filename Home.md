@@ -26,6 +26,7 @@ As ferramentas e tecnologias usadas nesse projeto foram:
 Algumas ideias do que podemos fazer no projeto:
 
 - [ ] colocar um calendário de eventos
+- [ ] colocar a versão do site em algum lugar visível
 - [ ] testes automatizados
   - [ ] frontend
   - [ ] backend
