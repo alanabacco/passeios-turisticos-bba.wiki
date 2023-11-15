@@ -1,6 +1,8 @@
 # Wiki Passeios Turísticos em Borborema!
 
-Vídeo explicando o sistema no PI1 https://youtu.be/z5bsqsNget0 <br />
+Vídeo de apresentação do sistema no PI1 https://youtu.be/z5bsqsNget0 <br />
+Vídeo de apresentação do sistema no PI2 https://youtu.be/-_gK450qXIE <br />
+
 [Figma do projeto](https://www.figma.com/file/53WifwAnRdBlo0wijRR3f6/passeios-turisticos-bba?type=design&node-id=205%3A10&mode=design&t=jYSmdoi0LtaQQLrj-1)
 
 ## Ferramentas
