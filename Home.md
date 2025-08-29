@@ -3,6 +3,8 @@
 Vídeo de apresentação do sistema no PI1 https://youtu.be/z5bsqsNget0 <br />
 Vídeo de apresentação do sistema no PI2 https://youtu.be/-_gK450qXIE <br />
 Vídeo de apresentação do sistema no PI3 https://youtu.be/hKpLlC9R7JY <br />
+Vídeo de apresentação do sistema no PI4 https://youtu.be/J0fVVICp-E0 <br />
+Vídeo de apresentação do sistema no PI5 https://youtu.be/1Dw5ouxGyxU <br />
 
 [Figma do projeto](https://www.figma.com/file/53WifwAnRdBlo0wijRR3f6/passeios-turisticos-bba?type=design&node-id=205%3A10&mode=design&t=jYSmdoi0LtaQQLrj-1)
 
